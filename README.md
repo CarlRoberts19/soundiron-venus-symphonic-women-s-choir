@@ -75,3 +75,4 @@ Articulation content is unchanged, but the rebuilt convolution and reworked sust
 Soundiron and Venus Symphonic Women's Choir are trademarks of Soundiron LLC. Kontakt is a trademark of Native Instruments GmbH. Windows is a trademark of Microsoft Corporation. Plugin and library behavior described here applies to the official Windows release.
 
 <!-- m:5d7a3533bb -->
+
